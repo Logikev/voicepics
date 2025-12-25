@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Speak to Your Photos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0f1220;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      max-width: 720px;
+      padding: 48px 24px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 12px;
+    }
+    p {
+      font-size: 1.2rem;
+      color: #cfd3ff;
+    }
+    .video {
+      background: #1b1f3b;
+      border-radius: 16px;
+      padding: 48px;
+      margin: 32px 0;
+    }
+    .video span {
+      font-size: 1.1rem;
+      color: #aab0ff;
+    }
+    .card {
+      background: #161a35;
+      padding: 24px;
+      border-radius: 16px;
+      margin-top: 24px;
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin-top: 16px;
+      font-weight: 600;
+    }
+    textarea, select, input {
+      width: 100%;
+      margin-top: 8px;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+    button {
+      margin-top: 24px;
+      padding: 14px 24px;
+      font-size: 1rem;
+      border-radius: 10px;
+      border: none;
+      background: #6c7cff;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #5a6bff;
+    }
+    footer {
+      margin-top: 48px;
+      font-size: 0.9rem;
+      color: #8890ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Speak to your photos</h1>
+    <p>
+      Save photos. Say why they matter.  
+      Find them later with your voice.
+    </p>
+
+    <div class="video">
+      <span>
+        🎥 Demo video coming soon  
+        <br />
+        (Tap photo → Speak → Search by voice)
+      </span>
+    </div>
+
+    <div class="card">
+      <h2>Quick question</h2>
+
+      <label>Would you use this app?</label>
+      <select>
+        <option>Yes</option>
+        <option>Maybe</option>
+        <option>No</option>
+      </select>
+
+      <label>What would you use it for?</label>
+      <textarea rows="4" placeholder="Receipts, memories, work notes, family photos..."></textarea>
+
+      <label>Email (optional – early access)</label>
+      <input type="email" placeholder="you@email.com" />
+
+      <button>Send feedback</button>
+    </div>
+
+    <footer>
+      Built to test an idea — not sell you anything.
+    </footer>
+  </div>
+</body>
+</html>
